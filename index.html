@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vinay Singh Portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for an SAP BTP Architect and SAP iRPA Developer. Visitors watch an animated career route from 2012 to today that lights up skills, certifications and awards, then read experience, projects and contact details. Black and white with a mint accent; also known as an online CV or resume site.">
+<meta name="description" content="Vinay Singh: SAP BTP Architect and SAP iRPA Developer with 14 years of experience. Clean-core S/4HANA extensions with RAP, CAP and Fiori, process automation with SAP Build, 4x SAP Certified including Generative AI. Open to roles in Luxembourg and the EU.">
+<meta name="keywords" content="SAP BTP Architect, SAP iRPA Developer, SAP RAP, SAP CAP, SAP Fiori, SAP UI5, OData, ABAP on HANA, SAP Build Process Automation, SAP Generative AI, Clean Core, S/4HANA, SAP ABAP HR">
+<meta name="author" content="Vinay Singh">
+<link rel="canonical" href="https://coderbaba9.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Vinay Singh: SAP BTP Architect &amp; SAP iRPA Developer">
+<meta property="og:description" content="14 years in SAP. Clean-core S/4HANA extensions with RAP, CAP and Fiori, automation with SAP Build, 4x SAP Certified incl. Generative AI. Open to EU roles.">
+<meta property="og:url" content="https://coderbaba9.github.io/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Vinay Singh","jobTitle":"SAP BTP Architect & SAP iRPA Developer","email":"mailto:singh.18vini@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Dehradun","addressRegion":"Uttarakhand","addressCountry":"IN"},"worksFor":{"@type":"Organization","name":"Deloitte"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Graphic Era Deemed to be University"},"sameAs":["https://www.linkedin.com/in/sapvinaysingh/","https://github.com/coderbaba9"],"knowsAbout":["SAP BTP","SAP RAP","SAP CAP","SAP Fiori","SAP UI5","OData","ABAP on HANA","SAP iRPA","SAP Build Process Automation","SAP Generative AI","SAP ABAP HR","Clean Core"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a recruiter-facing CV, confident and exact
+   IDEA a transit route map of a career, each employer a station on a true time scale
+   PICTURE the animated route 2012 to today; as the train passes, skills, certificates and awards light up
+   COLOUR white and black, one mint field #b8f5d0; at night black with mint as ink
+   TYPE Space Grotesk 700 display + Inter text
+   LAYOUT laptop: name and contact across the top, route full width on the mint band, skill board under it; phone: route turns vertical */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0c0c);--ink:light-dark(#0a0a0a,#eef3f0);--mute:light-dark(#4a4f4d,#a7b2ad);--line:light-dark(#dfe3e1,#25292a);--mint:#b8f5d0;--field:light-dark(#b8f5d0,#111614);--fieldInk:light-dark(#0a0a0a,#b8f5d0);--chip:light-dark(#ffffff,#1a201d)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,6vw,64px)}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:24px}
+h3{font-size:20px}
+p{margin:0 0 12px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{font:700 18px "Space Grotesk",sans-serif;text-decoration:none;margin-right:auto}
+.scroll{display:flex;gap:18px;overflow-x:auto;font-size:15px}
+.scroll a{flex:none;text-decoration:none;color:var(--mute);padding:6px 0}
+.scroll a:hover,.scroll a:focus-visible{color:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
+.role{font-size:clamp(18px,2vw,22px);font-weight:500;margin:14px 0 10px}
+.lede{color:var(--mute);max-width:62ch}
+.contact{list-style:none;padding:0;margin:0;display:grid;gap:10px;font-size:15px}
+.contact li{display:flex;gap:10px;align-items:baseline}
+.contact b{min-width:5.5em;font-weight:600}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,.scroll a:focus-visible{outline:3px solid #2fbf75;outline-offset:3px}
+.route{background:var(--field);color:var(--fieldInk)}
+.routeHead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+.yr{font:700 clamp(48px,8vw,96px)/1 "Space Grotesk",sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.now{font-size:15px;max-width:34ch}
+.fig{position:relative;height:330px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig text{font-family:Inter,sans-serif;fill:currentColor}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:16px;margin-top:24px;border-top:1.5px solid currentColor;padding-top:18px}
+.stats div{font-size:14px}
+.stats strong{display:block;font:700 clamp(30px,4vw,44px)/1 "Space Grotesk",sans-serif;font-variant-numeric:tabular-nums}
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
+.board h3{font-size:16px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.chips li{background:var(--chip);color:var(--ink);border:1.5px solid color-mix(in srgb,var(--fieldInk) 35%,transparent);border-radius:999px;padding:5px 12px;font-size:14px;transition:opacity .4s,transform .4s}
+.chips li.off{opacity:.28;transform:scale(.94)}
+.chips li.pop{animation:pop .5s}
+@keyframes pop{40%{transform:scale(1.12)}}
+.niche{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.niche article{border-top:3px solid var(--ink);padding-top:14px}
+.niche p{color:var(--mute);font-size:15px}
+.sec{border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:clamp(20px,4vw,56px)}
+.job{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+.job:first-of-type{padding-top:0}
+.when{font-size:14px;color:var(--mute);white-space:nowrap}
+.job h3 span{font-weight:500;color:var(--mute)}
+.job ul{margin:8px 0;padding-left:20px}
+.job li{margin-bottom:4px}
+.tags{font-size:14px;color:var(--mute)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{border:1.5px solid var(--line);border-radius:14px;padding:20px}
+.card .tags{margin-top:8px}
+.card a{font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mute)}
+td.d{white-space:nowrap;text-align:right}
+.award{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
+.star{width:36px;height:36px;border-radius:50%;background:var(--mint);display:grid;place-items:center;color:#0a0a0a}
+.cta{background:var(--ink);color:var(--bg)}
+.cta .btn{border-color:var(--bg);color:var(--bg)}
+.cta .btn.solid{background:var(--mint);border-color:var(--mint);color:#0a0a0a}
+.toast{font-size:14px;margin-top:10px;min-height:1.4em}
+footer{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.niche{grid-template-columns:repeat(2,minmax(0,1fr))}.board{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.hero,.split{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr);gap:4px}.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.niche{grid-template-columns:minmax(0,1fr)}.fig{height:640px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:left}.stack td::before{content:attr(data-l);color:var(--mute);font-size:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.chips li{transition:none}.chips li.pop{animation:none}}
+@media print{.top,.route .fig,.btns,.cta .btns{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top">Vinay Singh</a>
+    <nav class="scroll" aria-label="Sections">
+      <a href="#journey">Journey</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#awards">Awards</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="resume">
+<section class="band" id="top">
+  <div class="wrap hero">
+    <div>
+      <h1>Vinay Singh</h1>
+      <p class="role">SAP BTP Architect &amp; SAP iRPA Developer</p>
+      <p class="lede">I move custom ABAP out of the core and into SAP BTP apps that survive the next upgrade: clean-core S/4HANA extensions with RAP, CAP and Fiori, process automation with SAP Build, and Generative AI on real SAP processes. 14 years across Accenture, HCLTech, Barclays, Rialtes and Deloitte. 4x SAP Certified, including Generative AI.</p>
+      <div class="btns">
+        <a class="btn solid" href="#contact">Contact me</a>
+        <button class="btn" id="copyTop" type="button">Copy plain-text CV</button>
+      </div>
+    </div>
+    <ul class="contact" aria-label="Contact details">
+      <li><b>Current</b><span>Manager, Deloitte (Lead Developer, SAP BTP)</span></li>
+      <li><b>Location</b><span>Dehradun, India. Ready to relocate</span></li>
+      <li><b>Open to</b><span>Luxembourg and EU roles: hybrid, remote or on-site</span></li>
+      <li><b>Email</b><a href="mailto:singh.18vini@gmail.com">singh.18vini@gmail.com</a></li>
+      <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/sapvinaysingh/">linkedin.com/in/sapvinaysingh</a></li>
+      <li><b>GitHub</b><a href="https://github.com/coderbaba9">github.com/coderbaba9</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band route" id="journey" aria-labelledby="jh">
+  <div class="wrap">
+    <div class="routeHead">
+      <div>
+        <h2 id="jh" style="margin-bottom:6px">From first ABAP line to BTP architect</h2>
+        <p class="now" id="now">Deloitte, Manager: leading up to 10 developers on SAP BTP for public sector clients.</p>
+      </div>
+      <div style="text-align:right">
+        <div class="yr" id="yr" aria-live="off">2026</div>
+        <button class="btn" id="replay" type="button" style="border-color:currentColor;color:inherit;margin-top:8px">Replay journey</button>
+      </div>
+    </div>
+    <div class="fig" id="fig" role="img" aria-label="Career route from Accenture in 2012 through HCLTech, Barclays and Rialtes to Deloitte in 2025"><svg id="map"></svg></div>
+    <div class="stats">
+      <div><strong id="sYears">14</strong>years in SAP</div>
+      <div><strong id="sCos">5</strong>employers</div>
+      <div><strong id="sCerts">7</strong>certifications</div>
+      <div><strong id="sAwards">5</strong>awards</div>
+      <div><strong id="sTeam">10</strong>largest team led</div>
+    </div>
+    <div class="board" id="skills">
+      <div><h3>Skills: SAP BTP and clean core</h3><ul class="chips" id="c1"></ul></div>
+      <div><h3>Skills: ABAP, Fiori and data</h3><ul class="chips" id="c2"></ul></div>
+      <div><h3>Skills: automation, AI and delivery</h3><ul class="chips" id="c3"></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="about" aria-labelledby="ah">
+  <div class="wrap">
+    <h2 id="ah">What I bring to an S/4HANA team</h2>
+    <p class="lede" style="margin-bottom:28px">Most SAP teams I join have years of custom ABAP in the core and a deadline to move to S/4HANA. My niche is getting that code out of the core and into BTP, hands-on, while leading the team that builds it.</p>
+    <div class="niche">
+      <article><h3>Architecture</h3><p>Clean-core designs on SAP BTP with RAP, CAP and side-by-side extensions.</p></article>
+      <article><h3>Build</h3><p>Fiori/UI5 apps, OData services and ABAP on HANA, written by me, not only reviewed.</p></article>
+      <article><h3>Automation</h3><p>SAP iRPA and SAP Build Process Automation bots that remove manual steps from P2P, O2C and HR.</p></article>
+      <article><h3>Generative AI</h3><p>Certified SAP Generative AI Developer, adding AI features and Joule agents to real SAP processes.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" id="experience" aria-labelledby="eh">
+  <div class="wrap split">
+    <div><h2 id="eh">Experience</h2><p class="lede">Five employers, one direction: from ABAP delivery to BTP architecture and team leadership.</p></div>
+    <div>
+      <article class="job"><div class="when">Feb 2025 – Present<br>Hybrid</div><div>
+        <h3>Manager (Lead Developer, SAP BTP) <span>· Deloitte</span></h3>
+        <p>Lead Developer on SAP BTP programmes for public sector clients, leading a team of up to 10 developers.</p>
+        <ul><li>Lead the design and build of clean-core extensions on SAP BTP with RAP and CAP, delivered as Fiori apps</li><li>Automate manual public sector workflows with SAP iRPA and SAP Build Process Automation</li><li>Add Generative AI features to SAP solutions as a certified SAP Generative AI Developer</li><li>Set technical standards, review code and mentor the development team</li></ul>
+        <p class="tags">SAP BTP · SAP RAP · SAP CAP · SAP Fiori · SAP iRPA · SAP Build Process Automation · Generative AI</p></div></article>
+      <article class="job"><div class="when">Jan 2024 – Jan 2025<br>Dehradun, India</div><div>
+        <h3>Principal Managing Consultant <span>· Rialtes</span></h3>
+        <p>Principal consultant on SAP implementation projects, building on SAP BTP.</p>
+        <ul><li>Designed and built RAP and CAP services on SAP BTP, delivered as SAP Fiori apps</li><li>Developed ABAP extensions and supported end-to-end SAP ERP implementations</li><li>Advised clients on SAP solution design and technical approach</li></ul>
+        <p class="tags">SAP BTP · SAP RAP · SAP CAP · SAP Fiori · ABAP · SAP ERP · SAP Implementation</p></div></article>
+      <article class="job"><div class="when">Aug 2023 – Jan 2024<br>Pune, India · Hybrid</div><div>
+        <h3>BA4, SAP Developer <span>· Barclays</span></h3>
+        <p>SAP developer in banking, working across the bank's SAP landscape.</p>
+        <ul><li>Built SAP Fiori/UI5 apps on OData services</li><li>Developed and maintained object-oriented ABAP and Web Dynpro applications, including SAP ABAP HR</li><li>Supported SAP implementation work as part of the delivery team</li></ul>
+        <p class="tags">ABAP · OOP ABAP · Web Dynpro · OData · SAP Fiori · SAP UI5 · SAP ABAP HR</p></div></article>
+      <article class="job"><div class="when">Jul 2021 – Jul 2023<br>Noida, India</div><div>
+        <h3>Lead Consultant <span>· HCLTech</span></h3>
+        <p>Lead consultant for SAP ABAP and Fiori delivery on SAP ERP implementations, leading a team of 7 developers.</p>
+        <ul><li>Built SAP Fiori/UI5 apps backed by OData services</li><li>Led SAP ABAP HR development using object-oriented ABAP on SAP NetWeaver</li><li>Guided implementation work from design through go-live and support</li><li>Annual Catalyst Award, March 2022</li></ul>
+        <p class="tags">SAP Fiori · SAP UI5 · OData · SAP ABAP HR · OOP ABAP · SAP NetWeaver · SAP ERP</p></div></article>
+      <article class="job"><div class="when">Jul 2012 – Jul 2021<br>Gurugram, India</div><div>
+        <h3>Software Engineer Team Lead <span>· Accenture</span></h3>
+        <p>Team lead for technical SAP delivery across multiple clients, leading a team of 5. Responsible for RFPs and bids, demos, feasibility analysis, effort estimation, solution design, technical reviews, audits and performance optimisation.</p>
+        <ul><li>Built OData services and SAP Fiori/UI5 apps; developed SAP ABAP HR and object-oriented ABAP on SAP NetWeaver</li><li>Delivered full-cycle SAP ERP implementations and production support across HR, Finance, Manufacturing, Supply Chain and PLM</li><li>Accenture Celebrate Excellence (ACE) Award FY20 Q3, plus ACE Awards in 2015 and 2019 and an Out Perform Award in 2017</li></ul>
+        <p class="tags">SAP ABAP · SAP ABAP HR · OData · SAP Fiori · SAP UI5 · SAP NetWeaver · SAP ERP</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" id="projects" aria-labelledby="ph">
+  <div class="wrap">
+    <h2 id="ph">Projects and published work</h2>
+    <div class="grid2">
+      <article class="card"><h3>CAP document service: Fiori to Google Drive</h3>
+        <p>Attachments for SAP apps without storing files in HANA. Fiori UploadSet, App Router, CAP service and a storage adapter, with HANA holding only metadata. Files are OData media resources, uploaded in two steps and streamed straight to the store, never buffered. Tested end to end: wrong type (415), oversize (413), read-only user (403), no login (401).</p>
+        <p><a href="https://github.com/coderbaba9/cap-doc-service">Code and README on GitHub</a></p>
+        <p class="tags">SAP CAP · Node.js · OData V4 · SAPUI5 UploadSet · App Router · Google Drive API</p></article>
+      <article class="card"><h3>Public sector process automation</h3>
+        <p>At Deloitte, replacing manual public sector workflows with SAP iRPA and SAP Build Process Automation bots, alongside clean-core RAP and CAP extensions delivered as Fiori apps.</p>
+        <p class="tags">SAP iRPA · SAP Build Process Automation · SAP RAP · SAP CAP · SAP Fiori</p></article>
+      <article class="card"><h3>Joule Studio: first agent, step by step</h3>
+        <p>An 11-step guide from an empty BTP global account to a working Joule agent: entitlements, booster, roles, Agent Builder, skills as tools, testing on the timeline, release and deploy. Built on SAP Help and SAP's own tutorials.</p>
+        <p class="tags">SAP Joule Studio · SAP Build · Joule Agents · SAP BTP</p></article>
+      <article class="card"><h3>SAP Joule Roadmap 2026 and AI Roadmap 2026</h3>
+        <p>Two learning roadmaps published on LinkedIn: seven stages from the Joule demo to building your own agents with SAP's courses and repos, and seven stages of AI learning with 31 trusted GitHub repositories.</p>
+        <p class="tags">Generative AI · SAP Joule · Technical writing</p></article>
+      <article class="card"><h3>Neptune Orient Lines (NOL), Singapore</h3>
+        <p>ABAP development for a global shipping client, Sep 2012 – Mar 2014, at Accenture.</p>
+        <p class="tags">ABAP · SAP ERP</p></article>
+      <article class="card"><h3>Avantha Power Pvt. Ltd.</h3>
+        <p>ABAP development for a power sector client, Aug 2014 – Sep 2014, at Accenture.</p>
+        <p class="tags">ABAP · SAP ERP</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" id="certifications" aria-labelledby="ch">
+  <div class="wrap split">
+    <div><h2 id="ch">Certifications</h2><p class="lede">SAP Certified across architecture, development and Generative AI.</p></div>
+    <div class="scroll"><table class="stack">
+      <thead><tr><th>Certification</th><th>Issuer</th><th style="text-align:right">Issued</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Certification">SAP Certified Associate – SAP Generative AI Developer</td><td data-l="Issuer">SAP</td><td class="d" data-l="Issued">Apr 2025</td></tr>
+        <tr><td data-l="Certification">SAP Certified Professional – Solution Architect – SAP BTP</td><td data-l="Issuer">SAP</td><td class="d" data-l="Issued">Oct 2024</td></tr>
+        <tr><td data-l="Certification">SAP Certified Associate – Backend Developer – SAP Cloud Application Programming Model</td><td data-l="Issuer">SAP</td><td class="d" data-l="Issued">May 2024</td></tr>
+        <tr><td data-l="Certification">Generative AI at SAP (openSAP)</td><td data-l="Issuer">SAP</td><td class="d" data-l="Issued">Mar 2024</td></tr>
+        <tr><td data-l="Certification">SAP Certified Development Specialist – ABAP for SAP HANA 2.0</td><td data-l="Issuer">SAP</td><td class="d" data-l="Issued">Jul 2022</td></tr>
+        <tr><td data-l="Certification">SAP Certified Development Associate – SAP Fiori Application Developer</td><td data-l="Issuer">SAP</td><td class="d" data-l="Issued">Apr 2022</td></tr>
+        <tr><td data-l="Certification">IT Service Management</td><td data-l="Issuer">HCLTech</td><td class="d" data-l="Issued">Oct 2021</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="band sec" id="awards" aria-labelledby="awh">
+  <div class="wrap split">
+    <div><h2 id="awh">Honors and awards</h2><p class="lede">Five awards across two employers.</p></div>
+    <div>
+      <div class="award"><span class="star" aria-hidden="true">★</span><div><h3>Annual Catalyst Award</h3><p class="tags">HCLTech · March 2022</p></div></div>
+      <div class="award"><span class="star" aria-hidden="true">★</span><div><h3>Accenture Celebrate Excellence (ACE) Award, FY20 Q3</h3><p class="tags">Accenture · January 2020 · Winner of the FY20 Q3 Accenture Celebrate Excellence Awards</p></div></div>
+      <div class="award"><span class="star" aria-hidden="true">★</span><div><h3>ACE Award</h3><p class="tags">Accenture · September 2019</p></div></div>
+      <div class="award"><span class="star" aria-hidden="true">★</span><div><h3>Out Perform Award</h3><p class="tags">Accenture · March 2017</p></div></div>
+      <div class="award"><span class="star" aria-hidden="true">★</span><div><h3>ACE Award</h3><p class="tags">Accenture · March 2015</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" id="education" aria-labelledby="edh">
+  <div class="wrap split">
+    <div><h2 id="edh">Education</h2></div>
+    <div>
+      <article class="job"><div class="when">2008 – 2012</div><div><h3>Bachelor of Technology, Computer Science <span>· Graphic Era Deemed to be University</span></h3><p class="tags">Grade: 74%</p></div></article>
+      <article class="job"><div class="when">2006 – 2007</div><div><h3>Intermediate, PCM <span>· Saraswati Vidhya Mandir</span></h3></div></article>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="band cta" id="contact" aria-labelledby="cth">
+  <div class="wrap split">
+    <h2 id="cth">Hiring for SAP BTP or iRPA? Let's talk.</h2>
+    <div>
+      <p>Open to SAP BTP Architect and SAP iRPA Developer roles in Luxembourg and across the EU, ready to relocate. Email <strong>singh.18vini@gmail.com</strong> or message me on LinkedIn.</p>
+      <div class="btns">
+        <a class="btn solid" href="mailto:singh.18vini@gmail.com">Email Vinay</a>
+        <a class="btn" href="https://www.linkedin.com/in/sapvinaysingh/">LinkedIn profile</a>
+        <button class="btn" id="copyEmail" type="button">Copy email</button>
+        <button class="btn" id="copyCv" type="button">Copy plain-text CV</button>
+      </div>
+      <p class="toast" id="toast" role="status"></p>
+    </div>
+  </div>
+</section>
+<footer class="band" style="padding-block:24px"><div class="wrap">© 2026 Vinay Singh · SAP BTP Architect &amp; SAP iRPA Developer</div></footer>
+
+<script>
+{
+const stations=[
+ {t:2012.5,co:'Accenture',role:'Team Lead',now:'Accenture: SAP ABAP delivery, then team lead of 5 across HR, Finance, Manufacturing, SCM and PLM.',team:5},
+ {t:2021.5,co:'HCLTech',role:'Lead Consultant',now:'HCLTech, Lead Consultant: Fiori/UI5 and ABAP HR delivery, leading 7 developers.',team:7},
+ {t:2023.6,co:'Barclays',role:'SAP Developer',now:'Barclays: Fiori/UI5 apps on OData, OOP ABAP and Web Dynpro in banking.',team:7},
+ {t:2024.0,co:'Rialtes',role:'Principal Consultant',now:'Rialtes, Principal Managing Consultant: RAP and CAP services on SAP BTP.',team:7},
+ {t:2025.1,co:'Deloitte',role:'Manager',now:'Deloitte, Manager: leading up to 10 developers on SAP BTP for public sector clients.',team:10}];
+const skills=[
+ [1,'SAP BTP',2024.0],[1,'SAP RAP',2024.0],[1,'SAP CAP',2024.0],[1,'Clean core extensions',2024.0],[1,'Side-by-side extensions',2024.0],[1,'SAP Joule Studio',2025.5],
+ [2,'ABAP',2012.5],[2,'SAP ABAP HR',2012.6],[2,'OOP ABAP',2013],[2,'SAP NetWeaver',2013],[2,'OData',2016],[2,'SAP Fiori',2016],[2,'SAPUI5',2016],[2,'ABAP on HANA',2018],[2,'Web Dynpro',2023.6],
+ [3,'SAP ERP implementations',2012.5],[3,'Solution design',2015],[3,'Effort estimation & RFPs',2017],[3,'Performance tuning',2017],[3,'Team leadership',2018],[3,'SAP iRPA',2025.1],[3,'SAP Build Process Automation',2025.1],[3,'Generative AI',2024.2]];
+const certs=[2021.8,2022.3,2022.5,2024.2,2024.4,2024.8,2025.3];
+const awards=[2015.2,2017.2,2019.7,2020.0,2022.2];
+const T0=2012.5,T1=2026.95;
+const $=id=>document.getElementById(id);
+const lists={1:$('c1'),2:$('c2'),3:$('c3')};
+skills.forEach(s=>{const li=document.createElement('li');li.textContent=s[1];s.el=li;lists[s[0]].appendChild(li)});
+const svg=$('map'),fig=$('fig');let t=T1,W=0,H=0,vert=false;
+const pos=v=>{const f=(v-T0)/(T1-T0);return vert?{x:W*.18,y:20+f*(H-40)}:{x:24+f*(W-48),y:H*.5}};
+function draw(){
+ W=fig.clientWidth;H=fig.clientHeight;vert=W<560;
+ const a=pos(T0),b=pos(T1),c=pos(Math.min(t,T1));
+ let g='';
+ for(let y=2013;y<=2026;y++){const p=pos(y);if(!vert&&W<820&&y%2)continue;
+  g+=vert?`<line x1="${p.x-8}" x2="${p.x}" y1="${p.y}" y2="${p.y}" stroke="currentColor" opacity=".5"/><text x="${p.x-14}" y="${p.y+4}" font-size="12" text-anchor="end" opacity=".7">${y}</text>`
+  :`<line x1="${p.x}" x2="${p.x}" y1="${p.y+14}" y2="${p.y+22}" stroke="currentColor" opacity=".5"/><text x="${p.x}" y="${p.y+38}" font-size="12" text-anchor="middle" opacity=".7">${y}</text>`}
+ g+=`<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="currentColor" stroke-width="3" opacity=".25" stroke-linecap="round"/>`;
+ g+=`<line x1="${a.x}" y1="${a.y}" x2="${c.x}" y2="${c.y}" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>`;
+ awards.forEach(v=>{const p=pos(v);const on=t>=v;g+=vert?`<text x="${p.x+20}" y="${p.y+5}" font-size="15" opacity="${on?1:.2}">★</text>`:`<text x="${p.x}" y="${p.y-18}" font-size="15" text-anchor="middle" opacity="${on?1:.2}">★</text>`});
+ certs.forEach(v=>{const p=pos(v);const on=t>=v;g+=vert?`<rect x="${p.x+38}" y="${p.y-5}" width="10" height="10" transform="rotate(45 ${p.x+43} ${p.y})" fill="currentColor" opacity="${on?1:.2}"/>`:`<rect x="${p.x-5}" y="${p.y+58}" width="10" height="10" transform="rotate(45 ${p.x} ${p.y+63})" fill="currentColor" opacity="${on?1:.2}"/>`});
+ stations.forEach((s,i)=>{const p=pos(s.t),on=t>=s.t;const up=i%2===0;
+  g+=`<circle cx="${p.x}" cy="${p.y}" r="11" fill="${on?'currentColor':'var(--field)'}" stroke="currentColor" stroke-width="3"/>`;
+  if(vert){const y=p.y+(i===2?-10:i===3?16:4);g+=`<text x="${p.x+60}" y="${y}" font-size="15" font-weight="700" opacity="${on?1:.45}">${s.co}<tspan font-weight="400" font-size="13"> · ${s.role}</tspan></text>`}
+  else{const ty=up?p.y-56:p.y+104;const anchor=i===0?'start':i===4?'end':'middle';const x=i===0?p.x-10:i===4?Math.min(p.x+10,W):p.x+(i===2?-14:i===3?14:0);const an=i===2?'end':i===3?'start':anchor;
+   g+=`<line x1="${p.x}" x2="${p.x}" y1="${up?p.y-14:p.y+14}" y2="${up?ty+8:ty-18}" stroke="currentColor" opacity="${on?.6:.2}"/>`;
+   g+=`<text x="${x}" y="${ty}" font-size="16" font-weight="700" text-anchor="${an}" opacity="${on?1:.45}">${s.co}</text><text x="${x}" y="${ty+18}" font-size="13" text-anchor="${an}" opacity="${on?.85:.4}">${s.role}</text>`}});
+ g+=`<circle cx="${c.x}" cy="${c.y}" r="7" fill="var(--field)" stroke="currentColor" stroke-width="3"/>`;
+ svg.innerHTML=g+(vert?'':`<text x="${W-24}" y="${H-8}" font-size="13" text-anchor="end" opacity=".75">● employer  ★ award  ◆ certification</text>`);
+}
+function update(){
+ $('yr').textContent=Math.floor(t);
+ const cur=[...stations].reverse().find(s=>t>=s.t)||stations[0];
+ $('now').textContent=cur.now;
+ $('sYears').textContent=Math.max(0,Math.floor(t-T0+.0001));
+ $('sCos').textContent=stations.filter(s=>t>=s.t).length;
+ $('sCerts').textContent=certs.filter(v=>t>=v).length;
+ $('sAwards').textContent=awards.filter(v=>t>=v).length;
+ $('sTeam').textContent=cur.team;
+ skills.forEach(s=>{const on=t>=s[2];if(on&&s.el.classList.contains('off')){s.el.classList.remove('off');s.el.classList.add('pop')}else if(!on)s.el.classList.add('off')});
+ draw();
+}
+const ro=new ResizeObserver(draw);ro.observe(fig);
+let raf=0;
+function play(){
+ cancelAnimationFrame(raf);skills.forEach(s=>s.el.classList.remove('pop'));
+ const start=performance.now(),dur=9000;
+ const step=n=>{const f=Math.min(1,(n-start)/dur);t=T0+(T1-T0)*(f<.5?2*f*f:1-((-2*f+2)**2)/2);update();if(f<1)raf=requestAnimationFrame(step)};
+ t=T0;update();raf=requestAnimationFrame(step);
+}
+$('replay').addEventListener('click',play);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+update();if(!reduce)setTimeout(play,400);
+const toast=$('toast');
+async function copy(text,msg){try{await navigator.clipboard.writeText(text);toast.textContent=msg}catch(e){toast.textContent='Copy was blocked here. Select the text on the page instead.'}}
+function cvText(){
+ const parts=['VINAY SINGH','SAP BTP Architect & SAP iRPA Developer','singh.18vini@gmail.com | linkedin.com/in/sapvinaysingh | Dehradun, India (ready to relocate to the EU)',''];
+ for(const id of ['about','experience','projects','certifications','awards','education']){parts.push($(id).innerText.trim(),'')}
+ parts.push('SKILLS',skills.map(s=>s[1]).join(', '));
+ return parts.join('\n');
+}
+$('copyCv').addEventListener('click',()=>copy(cvText(),'Plain-text CV copied: paste it into any application form.'));
+$('copyTop').addEventListener('click',()=>{copy(cvText(),'Plain-text CV copied: paste it into any application form.');$('contact').scrollIntoView()});
+$('copyEmail').addEventListener('click',()=>copy('singh.18vini@gmail.com','Email address copied.'));
+}
+</script>
+</body>
+</html>
